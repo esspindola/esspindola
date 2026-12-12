@@ -1,65 +1,80 @@
 <div align="center">
 
-# Hi, I'm Francisco Espindola 👋
+<pre>
+$ whoami
+Francisco Espindola — Full Stack Engineer
+Buenos Aires, Argentina · online · open to projects
+</pre>
 
-### Full Stack Engineer — building products end to end, from idea to deployed
-
+[![Portfolio](https://img.shields.io/badge/ysc.com.ar-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ysc.com.ar)
 [![GitHub](https://img.shields.io/badge/GitHub-esspindola-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/esspindola)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-espindola--francisco-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/espindola-francisco)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:franespindola71@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-@fryscoo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@fryscoo)
 
 </div>
 
 <br/>
 
-## About Me
+I'm a Full Stack Engineer who builds digital products end to end — from interface to architecture. I care deeply about craft and clean code, and I like turning ideas into things people actually enjoy using: a solo-built arcade game with real players, a desktop app streamers rely on daily, a fintech platform moving real investor money.
 
-I'm a **Full Stack Engineer** based in Argentina. I care about craft and clean code, and I like turning ideas into things people actually enjoy using — from indie games built solo to real-money fintech platforms.
+Outside of client work I run my own studio, **YSC**, and make dev content on [YouTube](https://www.youtube.com/@fryscoo), [Instagram](https://instagram.com/fryscco_) and [TikTok](https://www.tiktok.com/@frysccouu).
 
-- 💻 Currently building at **TikLive TTS**, a desktop app streamers use live to read their chat out loud
-- 🚀 Run my own studio, **YSC**, taking projects from a client's idea to a finished product
-- 🎮 Designed, built and shipped **[Laizy](https://fryscco.itch.io/laizy)**, a full arcade game, solo — Windows, Linux & browser
-- 🎥 Also make content on [YouTube](https://www.youtube.com/@fryscoo), [Instagram](https://instagram.com/fryscco_) & [TikTok](https://www.tiktok.com/@frysccouu)
-- 📚 Studying a Higher Technical Degree in Web Development & Mobile Apps (ISSD, Córdoba)
+---
+
+## Experience
+
+| Period | Role | Where |
+|---|---|---|
+| Oct 2026 – Present | Full Stack Engineer | **TikLive TTS** — cross-platform desktop app read live by streamers across TikTok, Twitch, YouTube & Kick |
+| Dec 2025 – Aug 2026 | Full Stack Engineer | **Niuro · Tokenit** — blockchain real-estate investment platform; AWS infra, CI/CD, KYC, AI risk scoring |
+| Aug 2025 – Dec 2025 | Full Stack & Cloud Solutions Architect | **ZatoBox** — led tech direction for an open-source POS system (Next.js, Supabase, Docker) |
+| Jun 2025 – Oct 2025 | Full Stack Engineer | **Dragon Pyramid** — interfaces & role-based access for a gym management product |
+| Aug 2024 – Present | Independent Developer & Content Creator | **YSC by frysccou** — my own studio, client projects idea-to-production + technical content |
+
+## Education
+
+- **Instituto Superior Santo Domingo (ISSD)** — Higher Technical Degree in Web Development & Mobile Applications, 2025 – expected 2027 (Córdoba, online)
+- **Henry** — Full Stack Development Bootcamp, 2025
+- **Coderhouse** — Full Stack Development Program, 2025
+- **Código Facilito** — Modern Frontend Bootcamp, 2026
 
 ---
 
 ## Selected Work
 
-| Project | What it is |
-|---|---|
-| **[Laizy](https://fryscco.itch.io/laizy)** | Solo-built arcade dodge game — 10-zone story mode, an 8-class co-op roguelite, rhythm levels, online parties & leaderboards. Electron · Canvas 2D · Cloudflare Workers |
-| **[TikLiveTTS](https://www.tiklivetts.es/)** | Open-source Electron app that reads TikTok Live, Twitch, YouTube & Kick chat aloud while streaming, with OBS overlays & moderation. Electron · Express · WebSocket |
-| **[Tokenit](https://tokenit.cl)** | Blockchain real-estate investment platform — public marketplace + investor dashboard with KYC, digital signing and AI risk scoring. Meteor.js · React · Gatsby · Web3 |
-| **ZatoBox** | Open-source point-of-sale system with real-time inventory and Docker-based deployment, led technically end to end. Next.js · Supabase · Docker |
-| **[ConSentido Cognitivo](https://www.consentidocognitivo.site/)** | Accessible platform for a psychopedagogy practice. Next.js · Tailwind · Firebase |
+**[Laizy](https://fryscco.itch.io/laizy)** — an arcade dodge game I designed and built solo: a 10-zone Classic story with 10 bosses, Vykra (an 8-class co-op roguelite), rhythm levels built from any song, seasonal pass, local & online co-op and world leaderboards. Windows, Linux & browser.
+`Electron · Canvas 2D · Cloudflare Workers · D1`
 
-More on my [portfolio](https://github.com/esspindola).
+**[TikLiveTTS](https://www.tiklivetts.es/)** — open-source desktop app that reads TikTok Live, Twitch, YouTube & Kick chat aloud while streaming, with OBS overlays, moderation tools and subscription billing.
+`Electron · Express · WebSocket · Polar`
 
----
+**[Tokenit](https://tokenit.cl)** — public marketplace + investor dashboard for a Chilean blockchain real-estate platform: KYC, digital signing, AI risk scoring.
+`Meteor.js · React · Gatsby · Web3 · Python`
 
-## Tech Stack
+**ZatoBox** — open-source point-of-sale system with real-time inventory and a Docker-based deployment pipeline; led the technical side of the team.
+`Next.js · Supabase · Docker`
 
-<div align="center">
+**[ConSentido Cognitivo](https://www.consentidocognitivo.site/)** — accessible platform for a psychopedagogy practice.
+`Next.js · Tailwind · Firebase`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-</div>
+→ Full case studies and more projects on [ysc.com.ar](https://ysc.com.ar)
 
 ---
 
+## Stack
+
+**Languages** — HTML · CSS · JavaScript · TypeScript · Java · Python · PHP
+**Frontend** — React · Vue.js · Angular · Astro
+**Backend** — Node.js · NestJS · Spring Boot · Django · FastAPI · Laravel
+**Frameworks** — Next.js · Nuxt.js · Meteor · Gatsby
+**Mobile** — Flutter · Dart · React Native
+**Databases** — MongoDB · Supabase · Firebase · PostgreSQL · MySQL
+**Cloud / DevOps** — AWS (CloudFront, S3, App Runner) · Docker · GitHub Actions · CI/CD
+**Desktop** — Electron · Vite · electron-builder
+**Tools** — Git · GitHub · Figma · VS Code · Claude Code
+
+---
+
 <div align="center">
-
-<sub>Made with 🤍🐕 by <a href="https://github.com/esspindola"><strong>Francisco Espindola</strong></a></sub>
-
+<sub>Made with 🤍🐕 by <a href="https://github.com/esspindola"><strong>Francisco Espindola</strong></a> · <a href="https://ysc.com.ar">ysc.com.ar</a></sub>
 </div>
